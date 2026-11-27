@@ -1,23 +1,19 @@
-import { Geist, Geist_Mono } from "next/font/google";
-import { Shrikhand } from 'next/font/google';
+import { Poppins, Shrikhand } from 'next/font/google';
 
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const poppinsFont = Poppins({
+    subsets: ['latin'],
+    weight: ['400', '800'],
+    display: "swap",
+    variable: '--font-poppins',
 });
 
 const shrikhandFont = Shrikhand({
     subsets: ['latin'],
-    weight: 400,
+    weight: '400',
     variable: '--font-shrikhand'
-})
+});
 
 export const metadata = {
   title: "Create Next App",
@@ -26,7 +22,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
+    <html lang="en" className={`${poppinsFont.variable} ${shrikhandFont.variable}`}>
       <body>{children}</body>
     </html>
   );
