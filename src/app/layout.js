@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 
 const shrikhandFont = Shrikhand({
     subsets: ['latin'],
-    weight: 400,
+    weight: "400",
     variable: '--font-shrikhand'
-})
+});
 
 export const metadata = {
   title: "Create Next App",
