@@ -1,10 +1,17 @@
-import { Shrikhand } from 'next/font/google';
+import { Poppins, Shrikhand } from 'next/font/google';
 
 import "./globals.css";
 
+const poppinsFont = Poppins({
+    subsets: ['latin'],
+    weight: ['400', '800'],
+    display: "swap",
+    variable: '--font-poppins',
+});
+
 const shrikhandFont = Shrikhand({
     subsets: ['latin'],
-    weight: "400",
+    weight: '400',
     variable: '--font-shrikhand'
 });
 
@@ -15,7 +22,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${shrikhandFont.variable}`}>
+    <html lang="en" className={`${poppinsFont.variable} ${shrikhandFont.variable}`}>
       <body>{children}</body>
     </html>
   );
