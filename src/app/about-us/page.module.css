@@ -5,7 +5,17 @@
     background-color: #191919;
 }
 
-.pageBackgroundImg {
+.background {
+    position: absolute;
+
+    width: 100%;
+    height: 100dvh;
+
+    background-image: url("/images/about-us/background.png");
+    background-repeat: repeat-y;
+    background-size: 100% auto;
+    background-position: top center;
+
     opacity: 22%;
 
     pointer-events: none;   
