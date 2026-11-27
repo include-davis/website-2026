@@ -39,8 +39,6 @@
 .starIcon {
     position: absolute;
 
-    opacity: 20%;
-
     pointer-events: none;
 }
 
