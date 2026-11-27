@@ -9,8 +9,8 @@
     display: flex;
     flex-direction: column;
 
-    margin-top: 310px;
-    margin-left: 369.35px;
+    margin-top: 28.7vh;
+    margin-left: 25.65vw;
 
     gap: 8px;
 }
@@ -68,35 +68,35 @@
 
 .cluey {
     position: absolute;
-    top: 363.06px;
-    right: 183.14px;
+    top: 33.62vh;
+    right: 12.72vw;
 }
 
 .cloud1 {
     position: absolute;
-    top: 222px;
-    right: 360.66px;
+    top: 24.83vh;
+    right: 20.56vw;
 }
 
 .cloud2 {
     position: absolute;
-    top: 326px;
-    right: 38.99px;
+    top: 30.19vh;
+    right: 2.71vw;
 }
 
 .cloud3 {
     position: absolute;
-    top: 442px;
+    top: 40.93vh;
 }
 
 .cloud4 {
     position: absolute;
-    top: 555px;
-    right: 588.26px;
+    top: 51.39vh;
+    right: 40.85vw;
 }
 
 .cloud5 {
     position: absolute;
-    top: 660px;
-    left: 421.92px;
+    top: 61.11vh;
+    left: 29.3%;
 }
