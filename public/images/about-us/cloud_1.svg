@@ -1,0 +1,23 @@
+<svg width="121" height="76" viewBox="0 0 121 76" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g filter="url(#filter0_d_1196_8206)">
+<use xlink:href="#stroke0_1196_8206" fill="white"/>
+<use xlink:href="#stroke0_1196_8206" fill="white"/>
+<use xlink:href="#stroke0_1196_8206" fill="white"/>
+<mask id="stroke1_1196_8206" fill="white">
+<use xlink:href="#stroke0_1196_8206"/>
+</mask>
+<path d="M56.8643 0C72.4337 9.30587e-05 85.5203 11.282 89.2715 26.5664C90.9667 26.1055 92.7437 25.8614 94.5742 25.8613C106.344 25.8613 115.886 35.9922 115.886 48.4893C115.886 60.3895 107.234 70.143 96.2451 71.0479V71.1182H18.0713V70.8574C7.83913 69.2003 0 59.8169 0 48.4893C0.000175714 35.9922 9.54183 25.8613 21.3115 25.8613C22.4189 25.8613 23.5065 25.9511 24.5684 26.124C28.4616 11.0648 41.4453 0 56.8643 0Z" stroke-width="9.10181" stroke="black" mask="url(#stroke1_1196_8206)"/>
+</g>
+<defs>
+<filter id="filter0_d_1196_8206" x="0" y="0" width="120.023" height="75.2553" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="4.13719" dy="4.13719"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1196_8206"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1196_8206" result="shape"/>
+</filter>
+<path id="stroke0_1196_8206" d="M56.8643 0C72.4337 9.30587e-05 85.5203 11.282 89.2715 26.5664C90.9667 26.1055 92.7437 25.8614 94.5742 25.8613C106.344 25.8613 115.886 35.9922 115.886 48.4893C115.886 60.3895 107.234 70.143 96.2451 71.0479V71.1182H18.0713V70.8574C7.83913 69.2003 0 59.8169 0 48.4893C0.000175714 35.9922 9.54183 25.8613 21.3115 25.8613C22.4189 25.8613 23.5065 25.9511 24.5684 26.124C28.4616 11.0648 41.4453 0 56.8643 0Z"/>
+</defs>
+</svg>

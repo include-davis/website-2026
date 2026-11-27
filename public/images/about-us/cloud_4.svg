@@ -1,0 +1,23 @@
+<svg width="157" height="90" viewBox="0 0 157 90" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g filter="url(#filter0_d_1196_8188)">
+<use xlink:href="#stroke0_1196_8188" fill="white"/>
+<use xlink:href="#stroke0_1196_8188" fill="white"/>
+<use xlink:href="#stroke0_1196_8188" fill="white"/>
+<mask id="stroke1_1196_8188" fill="white">
+<use xlink:href="#stroke0_1196_8188"/>
+</mask>
+<path d="M65.7607 0C84.2072 0 99.7434 13.2207 104.429 31.2246C105.556 31.063 106.707 30.9785 107.876 30.9785C119.595 30.9786 129.468 39.364 132.468 50.792C133.494 50.5777 134.555 50.4648 135.641 50.4648C144.671 50.465 151.992 58.2383 151.992 67.8271C151.992 76.1747 146.444 83.1451 139.05 84.8105V85.1904H21.6445V84.8779C9.38882 82.8918 0 71.6522 0 58.084C0.000170861 43.1142 11.4289 30.9788 25.5273 30.9785C26.0691 30.9785 26.6073 30.9979 27.1406 31.0332C31.8857 13.1268 47.3796 0.000125331 65.7607 0Z" stroke-width="9.10181" stroke="black" mask="url(#stroke1_1196_8188)"/>
+</g>
+<defs>
+<filter id="filter0_d_1196_8188" x="0" y="0" width="156.129" height="89.3276" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="4.13719" dy="4.13719"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1196_8188"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1196_8188" result="shape"/>
+</filter>
+<path id="stroke0_1196_8188" d="M65.7607 0C84.2072 0 99.7434 13.2207 104.429 31.2246C105.556 31.063 106.707 30.9785 107.876 30.9785C119.595 30.9786 129.468 39.364 132.468 50.792C133.494 50.5777 134.555 50.4648 135.641 50.4648C144.671 50.465 151.992 58.2383 151.992 67.8271C151.992 76.1747 146.444 83.1451 139.05 84.8105V85.1904H21.6445V84.8779C9.38882 82.8918 0 71.6523 0 58.084C0.000170861 43.1142 11.4289 30.9788 25.5273 30.9785C26.0691 30.9785 26.6073 30.9979 27.1406 31.0332C31.8857 13.1268 47.3796 0.000125331 65.7607 0Z"/>
+</defs>
+</svg>
