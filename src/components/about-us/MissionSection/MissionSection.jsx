@@ -2,6 +2,19 @@ import styles from "./MissionSection.module.css"
 
 export default function MissionSection() {
     return (
-        <section></section>
+        <section className={styles.missionSection}>
+            <div className={styles.textSection}>
+                <h2 className={styles.header}>Our Mission</h2>
+
+                <div className={styles.descriptionSection}>
+                    <p>Include at Davis is a student-run organization at UC Davis dedicated to designing and building creative digital solutions that have a positive social impact. </p>
+                    <p>We connect passionate student designers and developers with local non-profits, student clinics, and small businesses to provide high quality websites, completely free of charge. Our dual mission is to empower our members with hands-on, real-world experience while helping community organizations thrive in the digital world.</p>
+                </div>
+            </div>
+
+            <div className={styles.interactableSection}>
+
+            </div>
+        </section>
     )
 }
