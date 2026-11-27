@@ -18,8 +18,8 @@ export default function MissionSection() {
 
             </div>
 
-            <Image className={styles.stars1} src={"/images/about-us/stars_1.svg"} alt="Stars" width={201.99} height={208.67} />
-            <Image className={styles.stars2} src={"/images/about-us/stars_2.svg"} alt="Stars" width={201.99} height={264.1} />
+            <Image className={`${styles.starIcon} ${styles.starIcon1}`} src={"/images/about-us/stars_1.svg"} alt="Stars" width={201.99} height={208.67} />
+            <Image className={`${styles.starIcon} ${styles.starIcon2}`} src={"/images/about-us/stars_2.svg"} alt="Stars" width={201.99} height={264.1} />
         </section>
     )
 }
