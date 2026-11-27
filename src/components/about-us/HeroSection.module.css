@@ -1,0 +1,40 @@
+.heroSection {
+    display: flex;
+    flex-direction: column;
+}
+
+.headerContainer {
+    position: relative;
+
+    height: 105.08px;
+}
+
+.header {
+    position: absolute;
+
+    font-family: var(--font-shrikhand);
+    font-weight: 400;
+    
+    font-size: 74px;
+    line-height: 1.42;
+    letter-spacing: 1.23px;
+
+    color: #FFFFFF;
+
+    -webkit-text-stroke: 1.54px #000000;
+}
+
+.headerOutline {
+    top: 6px;
+    left: 4px;
+    
+    color: #8D22F2;
+}
+
+.description {
+    width: 611px;
+
+    font-size: 18px;
+
+    text-wrap: wrap;
+}
