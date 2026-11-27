@@ -1,6 +1,6 @@
 import Image from 'next/image';
 
-import HeroSection from '@/components/about-us/HeroSection';
+import HeroSection from '@/components/about-us/HeroSection/HeroSection';
 
 import styles from './page.module.css';
 
