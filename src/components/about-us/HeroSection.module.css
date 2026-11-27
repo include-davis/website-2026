@@ -36,7 +36,9 @@
 
 .headerHashtagIcon {
     margin-left: 28px;
-    margin-right: 2px;
+    margin-right: -2px;
+    
+    margin-top: -5.5px;
 }
 
 .hidden {

@@ -7,11 +7,11 @@ export default function HeroSection() {
         <section className={styles.heroSection}>
             <div className={styles.headerContainer}>
                 <h1 className={`${styles.header} ${styles.headerOutline}`}>
-                    about <Image className={`${styles.headerHashtagIcon} ${styles.hidden}`} src="icons/include-hashtag.svg" alt='#include Hashtag Icon' width={65} height={65} />
+                    about <Image className={`${styles.headerHashtagIcon} ${styles.hidden}`} src="icons/include-hashtag.svg" alt='#include Hashtag Icon' width={67.5} height={67.5} />
                     include
                 </h1>
                 <h1 className={`${styles.header}`}>
-                    about <Image className={styles.headerHashtagIcon} src="icons/include-hashtag.svg" alt='#include Hashtag Icon' width={65} height={65} />
+                    about <Image className={styles.headerHashtagIcon} src="icons/include-hashtag.svg" alt='#include Hashtag Icon' width={67.5} height={65} />
                     include
                 </h1>
             </div>
