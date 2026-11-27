@@ -1,4 +1,6 @@
 .pageContainer {
+    position: relative;
+
     display: flex;
     flex-direction: column;
 
@@ -7,13 +9,11 @@
 
 .background {
     position: absolute;
-
-    width: 100%;
-    height: 100dvh;
+    inset: 0;
 
     background-image: url("/images/about-us/background.png");
-    background-repeat: repeat-y;
-    background-size: 100% auto;
+    background-repeat: repeat;
+    background-size: 1042px 1024px;
     background-position: top center;
 
     opacity: 22%;
@@ -21,8 +21,12 @@
     pointer-events: none;   
 }
 
-.backgroundSwoopImg {
-    margin-top: 80px;
+.backgroundSwooshContainer {
+    position: absolute;
+    top: 80px;
+        
+    width: 100%;
+    height: 894px;
 
     pointer-events: none;
 }

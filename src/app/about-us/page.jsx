@@ -9,7 +9,10 @@ export default function AboutUsPage() {
     return (
         <div className={styles.pageContainer}>
             <div className={styles.background}></div>
-            <Image className={styles.backgroundSwoopImg} src={"/images/about-us/background-swoosh.png"} alt="Background Swoosh" priority fill />
+
+            <div className={styles.backgroundSwooshContainer}>
+                <Image src={"/images/about-us/background-swoosh.png"} alt="Background Swoosh" priority fill />
+            </div>
 
             <HeroSection />
             <MissionSection />
