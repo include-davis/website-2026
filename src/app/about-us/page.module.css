@@ -7,8 +7,12 @@
 
 .pageBackgroundImg {
     opacity: 22%;
+
+    pointer-events: none;   
 }
 
 .backgroundSwoopImg {
     margin-top: 80px;
+
+    pointer-events: none;
 }

@@ -40,10 +40,14 @@
     position: absolute;
     top: 30.28vh;
     right: 2.22%;
+
+    pointer-events: none;
 }
 
 .stars2 {
     position: absolute;
     top: 103vh;
     left: 12.85%;
+
+    pointer-events: none;
 }

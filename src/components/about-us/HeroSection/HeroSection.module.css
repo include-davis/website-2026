@@ -72,6 +72,8 @@
     right: 12.72%;
 
     scale: 1.25;
+
+    pointer-events: none;
 }
 
 .cloud1 {
@@ -80,6 +82,8 @@
     right: 20.56%;
 
     scale: 1.1;
+
+    pointer-events: none;
 }
 
 .cloud2 {
@@ -88,6 +92,8 @@
     right: 2.71%;
 
     scale: 1.1;
+
+    pointer-events: none;
 }
 
 .cloud3 {
@@ -95,6 +101,8 @@
     top: 40.93vh;
 
     scale: 1.1;
+
+    pointer-events: none;
 }
 
 .cloud4 {
@@ -103,6 +111,8 @@
     right: 40.85%;
 
     scale: 1.1;
+
+    pointer-events: none;
 }
 
 .cloud5 {
@@ -111,4 +121,6 @@
     left: 29.3%;
 
     scale: 1.1;
+
+    pointer-events: none;
 }
