@@ -70,33 +70,45 @@
     position: absolute;
     top: 33.62vh;
     right: 12.72vw;
+
+    scale: 1.25;
 }
 
 .cloud1 {
     position: absolute;
     top: 24.83vh;
     right: 20.56vw;
+
+    scale: 1.1;
 }
 
 .cloud2 {
     position: absolute;
     top: 30.19vh;
     right: 2.71vw;
+
+    scale: 1.1;
 }
 
 .cloud3 {
     position: absolute;
     top: 40.93vh;
+
+    scale: 1.1;
 }
 
 .cloud4 {
     position: absolute;
     top: 51.39vh;
     right: 40.85vw;
+
+    scale: 1.1;
 }
 
 .cloud5 {
     position: absolute;
     top: 61.11vh;
     left: 29.3%;
+
+    scale: 1.1;
 }
