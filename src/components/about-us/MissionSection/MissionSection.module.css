@@ -1,4 +1,5 @@
 .missionSection {
+    position: relative;
     z-index: 5;
     
     display: flex;
@@ -33,4 +34,16 @@
 
 .interactableSection {
 
+}
+
+.stars1 {
+    position: absolute;
+    top: 30.28vh;
+    right: 2.22%;
+}
+
+.stars2 {
+    position: absolute;
+    top: 103vh;
+    left: 12.85%;
 }

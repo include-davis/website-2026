@@ -1,0 +1,43 @@
+<svg width="317" height="344" viewBox="0 0 317 344" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_1196_8169)">
+<path d="M146.105 219.95C141.309 226.677 130.69 223.326 131.054 215.2L132.625 180.096C132.739 177.542 131.631 175.11 129.63 173.525L102.302 151.879C96.4102 147.213 99.7055 137.726 107.355 137.333L142.835 135.511C145.432 135.377 147.844 134.057 149.352 131.942L170.069 102.881C174.864 96.1537 185.484 99.5054 185.12 107.632L183.548 142.735C183.434 145.289 184.542 147.721 186.543 149.306L213.871 170.952C219.763 175.619 216.468 185.105 208.819 185.498L173.338 187.32C170.741 187.454 168.329 188.774 166.821 190.889L146.105 219.95Z" fill="white" fill-opacity="0.2" shape-rendering="crispEdges"/>
+</g>
+<g filter="url(#filter1_d_1196_8169)">
+<path d="M231.762 121.072C230.703 122.559 228.356 121.818 228.437 120.022L228.784 112.265C228.809 111.701 228.564 111.164 228.122 110.814L222.083 106.03C220.781 104.999 221.51 102.903 223.2 102.816L231.04 102.414C231.614 102.384 232.147 102.092 232.48 101.625L237.058 95.2034C238.117 93.7168 240.464 94.4574 240.384 96.2531L240.036 104.01C240.011 104.574 240.256 105.112 240.698 105.462L246.737 110.245C248.039 111.276 247.311 113.372 245.62 113.459L237.78 113.862C237.206 113.891 236.673 114.183 236.34 114.65L231.762 121.072Z" fill="white" fill-opacity="0.2" shape-rendering="crispEdges"/>
+</g>
+<g filter="url(#filter2_d_1196_8169)">
+<path d="M170.809 303.382C168.945 305.996 164.818 304.694 164.959 301.535L165.57 287.893C165.615 286.9 165.184 285.955 164.406 285.339L153.785 276.926C151.495 275.113 152.776 271.426 155.749 271.273L169.538 270.565C170.548 270.513 171.485 270 172.071 269.178L180.123 257.883C181.986 255.269 186.113 256.571 185.972 259.73L185.361 273.373C185.317 274.365 185.748 275.31 186.525 275.926L197.146 284.339C199.436 286.153 198.155 289.84 195.183 289.992L181.393 290.7C180.384 290.752 179.446 291.266 178.861 292.087L170.809 303.382Z" fill="white" fill-opacity="0.2" shape-rendering="crispEdges"/>
+</g>
+<defs>
+<filter id="filter0_d_1196_8169" x="-0.000221252" y="2.28882e-05" width="316.174" height="322.831" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="49.6422"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.4 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1196_8169"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1196_8169" result="shape"/>
+</filter>
+<filter id="filter1_d_1196_8169" x="199.478" y="72.4699" width="69.865" height="71.3357" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="10.9694"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.4 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1196_8169"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1196_8169" result="shape"/>
+</filter>
+<filter id="filter2_d_1196_8169" x="114.026" y="217.899" width="122.88" height="125.467" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="19.2932"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.4 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1196_8169"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1196_8169" result="shape"/>
+</filter>
+</defs>
+</svg>
