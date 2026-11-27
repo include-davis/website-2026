@@ -65,3 +65,32 @@
 
     text-wrap: wrap;
 }
+
+.cloud1 {
+    position: absolute;
+    top: 222px;
+    right: 360.66px;
+}
+
+.cloud2 {
+    position: absolute;
+    top: 326px;
+    right: 38.99px;
+}
+
+.cloud3 {
+    position: absolute;
+    top: 442px;
+}
+
+.cloud4 {
+    position: absolute;
+    top: 555px;
+    right: 588.26px;
+}
+
+.cloud5 {
+    position: absolute;
+    top: 660px;
+    left: 421.92px;
+}
