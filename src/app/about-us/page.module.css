@@ -1,4 +1,12 @@
 .pageContainer {
+    height: 100dvh;
+
     display: flex;
     flex-direction: column;
+
+    background-color: #191919;
+}
+
+.pageBackgroundImg {
+    opacity: 22%;
 }

@@ -1,3 +1,5 @@
+import Image from 'next/image';
+
 import HeroSection from '@/components/about-us/HeroSection';
 
 import styles from './page.module.css';
@@ -5,6 +7,8 @@ import styles from './page.module.css';
 export default function AboutUsPage() {
     return (
         <div className={styles.pageContainer}>
+            <Image className={styles.pageBackgroundImg} src={"/images/about-us/about-us-background.png"} alt="Background" priority fill />
+
             <HeroSection />
         </div>
     )
