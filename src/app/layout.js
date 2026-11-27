@@ -4,7 +4,7 @@ import "./globals.css";
 
 const poppinsFont = Poppins({
     subsets: ['latin'],
-    weight: ['400', '800'],
+    weight: ['400', '600'],
     display: "swap",
     variable: '--font-poppins',
 });
