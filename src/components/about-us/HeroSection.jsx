@@ -20,6 +20,8 @@ export default function HeroSection() {
                     <p className={styles.description}>#include is a student organization based at the University of California, Davis dedicated to serving organizations across Yolo County.</p>
                 </div>
 
+            <Image className={styles.cluey} src={"/images/about-us/hero_cluey.svg"} alt="Cluey" width={286.54} height={303.53} />
+
             <Image className={styles.cloud1} src={"/images/about-us/cloud_1.svg"} alt="Cloud" width={115.89} height={71.12} />
             <Image className={styles.cloud2} src={"/images/about-us/cloud_2.svg"} alt="Cloud" width={190.81} height={106.95} />
             <Image className={styles.cloud3} src={"/images/about-us/cloud_3.svg"} alt="Cloud" width={190.81} height={106.95} />

@@ -66,6 +66,12 @@
     text-wrap: wrap;
 }
 
+.cluey {
+    position: absolute;
+    top: 363.06px;
+    right: 183.14px;
+}
+
 .cloud1 {
     position: absolute;
     top: 222px;
