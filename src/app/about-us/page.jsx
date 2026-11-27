@@ -7,8 +7,8 @@ import styles from './page.module.css';
 export default function AboutUsPage() {
     return (
         <div className={styles.pageContainer}>
-            <Image className={styles.pageBackgroundImg} src={"/images/about-us/about-us-background.png"} priority fill />
-            <Image className={styles.backgroundSwoopImg} src={"/images/about-us/background-swoosh.svg"} priority fill />
+            <Image className={styles.pageBackgroundImg} src={"/images/about-us/about-us-background.png"} alt="Background" priority fill />
+            <Image className={styles.backgroundSwoopImg} src={"/images/about-us/background-swoosh.svg"} alt="Background" priority fill />
 
             <HeroSection />
         </div>
