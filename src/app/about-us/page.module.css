@@ -10,3 +10,9 @@
 .pageBackgroundImg {
     opacity: 22%;
 }
+
+.backgroundSwoopImg {
+    margin-top: 80px;
+
+    object-fit: cover;
+}
