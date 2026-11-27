@@ -1,12 +1,23 @@
 .heroSection {
     display: flex;
+    align-items: center;
+}
+
+.textSection {
+    display: flex;
     flex-direction: column;
+
+    margin-top: 310px;
+    margin-left: 369.35px;
+
+    gap: 8px;
 }
 
 .headerContainer {
     position: relative;
 
-    height: 105.08px;
+    width: 627px;
+    height: 112px;
 }
 
 .header {
@@ -37,7 +48,7 @@
 .headerHashtagIcon {
     margin-left: 28px;
     margin-right: -2px;
-    
+
     margin-top: -5.5px;
 }
 
