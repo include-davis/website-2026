@@ -1,7 +1,7 @@
 import Image from 'next/image';
 
 import HeroSection from '@/components/about-us/HeroSection/HeroSection';
-import MissionSection from '@/components/about-us/MissionSection';
+import MissionSection from '@/components/about-us/MissionSection/MissionSection';
 
 import styles from './page.module.css';
 
