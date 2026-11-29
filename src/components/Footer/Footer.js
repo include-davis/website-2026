@@ -5,9 +5,9 @@ import { InstagramIcon, MailIcon, LinkedInIcon } from "./socialIcons";
 import styles from "./Footer.module.scss";
 
 const socials = [
-  { href: "https://www.instagram.com/includedavis/", label: "Instagram", Icon: InstagramIcon },
+  { href: "https://www.instagram.com/", label: "Instagram", Icon: InstagramIcon },
   { href: `mailto:${contactEmail}`, label: "Email", Icon: MailIcon },
-  { href: "https://www.linkedin.com/company/includedavis/", label: "LinkedIn", Icon: LinkedInIcon },
+  { href: "https://www.linkedin.com/", label: "LinkedIn", Icon: LinkedInIcon },
 ];
 
 export default function Footer() {
@@ -16,10 +16,11 @@ export default function Footer() {
       <div className={styles.inner}>
         <Link href="/" className={styles.logo}>
           <Image
-            src="/images/footer-mascot-logo.png"
-            alt="#include home"
-            width={200}
-            height={234}
+            src="/footer_logo.svg"      // mascot image
+            alt=""
+            width={700}
+            height={720}
+            className={styles.mascot}
           />
         </Link>
 
@@ -27,7 +28,7 @@ export default function Footer() {
           <h2 className={styles.heading}>Let’s Connect</h2>
           <p className={styles.text}>
             Want to work with us? Contact us at{" "}
-            <a href={`mailto:${contactEmail}`}>{contactEmail}</a>!
+            {contactEmail}!
           </p>
 
           <ul className={styles.socials}>

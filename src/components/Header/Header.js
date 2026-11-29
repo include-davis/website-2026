@@ -23,7 +23,7 @@ export default function Header() {
       <div className={styles.inner}>
         <Link href="/" className={styles.logo} onClick={closeMenu}>
           <Image
-            src="/public/include-wordmark.svg"
+            src="/Include_Logo.svg"
             alt="#include home"
             width={124}
             height={28}

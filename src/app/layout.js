@@ -4,7 +4,6 @@ import Footer from "@/components/Footer/Footer.js";
 import "./globals.scss";
 import { Poppins, Shrikhand } from 'next/font/google';
 
-import "./globals.css";
 
 const poppinsFont = Poppins({
     subsets: ['latin'],
