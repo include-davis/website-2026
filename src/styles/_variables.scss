@@ -1,0 +1,49 @@
+// Breakpoints
+$bp-tablet: 900px;
+$bp-mobile: 768px;
+$bp-small: 560px;
+
+// Media query helpers
+@mixin tablet {
+  @media (max-width: $bp-tablet) {
+    @content;
+  }
+}
+
+@mixin mobile {
+  @media (max-width: $bp-mobile) {
+    @content;
+  }
+}
+
+@mixin small {
+  @media (max-width: $bp-small) {
+    @content;
+  }
+}
+
+// Shared focus ring
+@mixin focus-ring($offset: 4px) {
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: $offset;
+  }
+}
+
+// Grey gradient pill/circle used by "Get Involved" and the social icons
+@mixin pill-surface {
+  border: 1px solid var(--pill-border);
+  background: var(--pill-gradient);
+  transition: filter 0.2s;
+
+  &:hover {
+    filter: brightness(1.15);
+  }
+}
+
+// Thin divider line aligned to the content width
+@mixin divider-line {
+  content: "";
+  height: 1px;
+  background: var(--divider);
+}

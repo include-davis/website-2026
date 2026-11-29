@@ -1,0 +1,134 @@
+@use "../../styles/variables" as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--background);
+}
+
+.inner {
+  position: relative;
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: 0 var(--page-gutter);
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  // Divider line under the header, aligned to the content width
+  &::after {
+    @include divider-line;
+    position: absolute;
+    left: var(--page-gutter);
+    right: var(--page-gutter);
+    bottom: 0;
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  @include focus-ring;
+}
+
+.navList {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+
+  @include mobile {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 8px var(--page-gutter) 20px;
+  }
+}
+
+.navLink {
+  font-size: 0.9375rem;
+  color: var(--foreground);
+  opacity: 0.9;
+  transition: opacity 0.2s;
+  @include focus-ring;
+
+  &:hover,
+  &.active {
+    opacity: 1;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+  }
+
+  @include mobile {
+    display: block;
+    padding: 12px 0;
+  }
+}
+
+// "Get Involved" pill
+.cta {
+  display: inline-block;
+  padding: 8px 18px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  border-radius: 999px;
+  @include pill-surface;
+  @include focus-ring;
+
+  @include mobile {
+    margin-top: 12px;
+  }
+}
+
+.skipLink {
+  position: absolute;
+  left: 16px;
+  top: -100px;
+  padding: 8px 16px;
+  background: var(--foreground);
+  color: var(--background);
+
+  &:focus {
+    top: 8px;
+  }
+}
+
+// Hamburger: hidden on desktop
+.menuButton {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  @include focus-ring;
+
+  @include mobile {
+    display: flex;
+  }
+}
+
+.bar {
+  width: 24px;
+  height: 2px;
+  background: var(--foreground);
+}
+
+.nav {
+  @include mobile {
+    display: none;
+    position: absolute;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    background: var(--background);
+    border-bottom: 1px solid var(--divider);
+
+    &.navOpen {
+      display: block;
+    }
+  }
+}
