@@ -5,9 +5,9 @@ import { InstagramIcon, MailIcon, LinkedInIcon } from "./socialIcons";
 import styles from "./Footer.module.scss";
 
 const socials = [
-  { href: "https://www.instagram.com/", label: "Instagram", Icon: InstagramIcon },
+  { href: "https://www.instagram.com/includedavis/", label: "Instagram", Icon: InstagramIcon },
   { href: `mailto:${contactEmail}`, label: "Email", Icon: MailIcon },
-  { href: "https://www.linkedin.com/", label: "LinkedIn", Icon: LinkedInIcon },
+  { href: "https://www.linkedin.com/company/includedavis", label: "LinkedIn", Icon: LinkedInIcon },
 ];
 
 export default function Footer() {
