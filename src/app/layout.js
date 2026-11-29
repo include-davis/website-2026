@@ -1,16 +1,22 @@
-import { Geist, Geist_Mono } from "next/font/google";
+// import { Geist, Geist_Mono } from "next/font/google";
 import Header from "@/components/Header/Header.js";
 import Footer from "@/components/Footer/Footer.js";
 import "./globals.scss";
+import { Poppins, Shrikhand } from 'next/font/google';
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
+import "./globals.css";
+
+const poppinsFont = Poppins({
+    subsets: ['latin'],
+    weight: ['400', '600'],
+    display: "swap",
+    variable: '--font-poppins',
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const shrikhandFont = Shrikhand({
+    subsets: ['latin'],
+    weight: '400',
+    variable: '--font-shrikhand'
 });
 
 export const metadata = {
@@ -20,11 +26,11 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
+    <html lang="en" className={`${poppinsFont.variable} ${shrikhandFont.variable}`}>
       <body>
-      <Header />
-      {children}
-      <Footer />
+        <Header />
+        {children}
+        <Footer />
       </body>
     </html>
   );
