@@ -1,0 +1,73 @@
+.missionPlanet {
+    position: relative;
+}
+
+.missionPlanetTitle {
+    position: absolute;
+    top: -41.57px;
+    left: 12.26px;
+}
+
+.missionPlanetImgContainer {
+    position: relative;
+
+    width: 326.39px;
+    height: 311.19px;
+}
+
+/* Shows text when hovering */
+.missionPlanetImgContainer:hover > .missionPlanetText {
+    opacity: 1;
+}
+
+/* Education and Innovation also have a white halo */
+.missionPlanetImgHalo {
+    filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.2)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.3));
+}
+
+/* This is done since the planet svgs usually have a border and this lets them go edge-to-edge */
+.missionPlanetImg {
+    position: absolute;
+    z-index: 1;
+
+    filter: drop-shadow(0 0 20px rgba(0, 0, 0, 0.3));
+
+    opacity: 1;
+    transition: opacity 300ms ease-out;
+}
+
+/* This should only animate when img-alt is present since it hides itself to show the alt */
+.missionPlanetImg.animate:hover {
+    opacity: 0;
+}
+
+.missionPlanetImgAlt {
+    position: absolute;
+    z-index: 0;
+}
+
+.missionPlanetText {
+    position: absolute;
+    z-index: 2;
+
+    top: 108.75px;
+    left: 41.88px;
+
+    width: 245px;
+
+    color: #FFF;
+
+    font-size: 18px;
+    font-weight: 500;
+    line-height: normal;
+    text-align: center;
+
+    opacity: 0;
+    transition: opacity 300ms ease-out;
+}
+
+.missionPlanetHoverToRead {
+    position: absolute;
+    top: calc(311.19px + 1.05px);
+    right: 101.72px;
+}
