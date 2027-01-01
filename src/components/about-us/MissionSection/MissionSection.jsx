@@ -2,6 +2,8 @@ import Image from "next/image";
 
 import MissionPlanet from "./MissionPlanet";
 
+import { MISSION_PLANETS_DATA } from "@/data/MissionPlanetsData";
+
 import styles from "./MissionSection.module.css"
 
 export default function MissionSection() {
@@ -17,7 +19,9 @@ export default function MissionSection() {
             </div>
 
             <div className={styles.interactableSection}>
-                <MissionPlanet />
+                {MISSION_PLANETS_DATA.map(planetData => (
+                    <MissionPlanet key={planetData.id} {...planetData} />
+                ))}
             </div>
 
             <Image className={`${styles.starIcon} ${styles.starIcon1}`} src={"/images/about-us/stars_1.svg"} alt="Stars" width={201.99} height={208.67} />
