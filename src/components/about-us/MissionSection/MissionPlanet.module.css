@@ -10,6 +10,11 @@
     position: relative;
 }
 
+/* The img should only animate when img-alt is present since it hides itself to show the alt */
+.missionPlanetImgContainer:hover > .missionPlanetImg.animate {
+    opacity: 0;
+}
+
 /* Shows text when hovering */
 .missionPlanetImgContainer:hover > .missionPlanetText {
     opacity: 1;
@@ -29,11 +34,6 @@
 
     opacity: 1;
     transition: opacity 300ms ease-out;
-}
-
-/* This should only animate when img-alt is present since it hides itself to show the alt */
-.missionPlanetImg.animate:hover {
-    opacity: 0;
 }
 
 .missionPlanetImgAlt {
