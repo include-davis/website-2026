@@ -2,15 +2,16 @@ export const MISSION_PLANETS_DATA = [
     {
         id: "Community",
         titleSVGProps: {
-            svgSrc: "/images/about-us/mission/community-title.svg",
+            svg: "/images/about-us/mission/community-title.svg",
             width: 172.65,
             height: 103.54,
             top: -41.57,
             left: 12.26
         },
         planetSVGProps: {
-            svgSrc: "/images/about-us/mission/community-planet.svg",
-            svgSrcHover: null,
+            svg: "/images/about-us/mission/community-planet.svg",
+            svgHover: null,
+            doesHaveHalo: false,
             width: 326.39,
             height: 311.19
         },
@@ -21,11 +22,41 @@ export const MISSION_PLANETS_DATA = [
             left: 41.88
         },
         hoverToReadSVGProps: {
-            svgSrc: "/images/about-us/mission/community-hover-to-read.svg",
+            svg: "/images/about-us/mission/community-hover-to-read.svg",
             width: 123.81,
             height: 23.08,
             top: 311.19 + 1.05,
             right: 101.72
+        }
+    },
+    {
+        id: "Education",
+        titleSVGProps: {
+            svg: "/images/about-us/mission/education-title.svg",
+            width: 164.54,
+            height: 57.81,
+            top: -42.16,
+            left: 57.75
+        },
+        planetSVGProps: {
+            svg: "/images/about-us/mission/education-planet.svg",
+            svgHover: "/images/about-us/mission/education-planet-hover.svg",
+            doesHaveHalo: true,
+            width: 348.32,
+            height: 293
+        },
+        textProps: {
+            text: "Learn from peers and leaders, by sharing ideas and growing",
+            width: 245,
+            top: 108.75,
+            left: 41.88
+        },
+        hoverToReadSVGProps: {
+            svg: "/images/about-us/mission/education-hover-to-read.svg",
+            width: 87.09,
+            height: 94.05,
+            top: 209.56,
+            left: 224.11
         }
     }
 ]

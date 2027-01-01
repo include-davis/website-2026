@@ -8,7 +8,7 @@ export default function MissionPlanet({ id, titleSVGProps, planetSVGProps, textP
             <Image 
                 className={styles.missionPlanetTitle} 
                 style={{ ...titleSVGProps }}
-                src={titleSVGProps.svgSrc} 
+                src={titleSVGProps.svg} 
                 alt={id} 
                 width={titleSVGProps.width} height={titleSVGProps.height} 
             />
@@ -18,16 +18,20 @@ export default function MissionPlanet({ id, titleSVGProps, planetSVGProps, textP
                 style={{ ...planetSVGProps }}
             >
                 <Image 
-                    className={`${styles.missionPlanetImg} ${planetSVGProps.svgSrcHover != null ? styles.animate : ''}`} 
-                    src={planetSVGProps.svgSrc} 
+                    className={`
+                        ${styles.missionPlanetImg} 
+                        ${planetSVGProps.svgHover != null && styles.animate}
+                        ${planetSVGProps.doesHaveHalo && styles.missionPlanetImgHalo}
+                    `} 
+                    src={planetSVGProps.svg} 
                     alt={`${id} Planet`}
                     width={planetSVGProps.width} height={planetSVGProps.height} 
                 />
 
-                {planetSVGProps.svgSrcHover != null && 
+                {planetSVGProps.svgHover != null && 
                     <Image 
                         className={styles.missionPlanetImgAlt} 
-                        src={planetSVGProps.svgSrcHover} 
+                        src={planetSVGProps.svgHover} 
                         alt={`${id} Planet Hover`}
                         width={planetSVGProps.width} height={planetSVGProps.height} 
                     />
@@ -44,7 +48,7 @@ export default function MissionPlanet({ id, titleSVGProps, planetSVGProps, textP
             <Image 
                 className={styles.missionPlanetHoverToRead} 
                 style={{ ...hoverToReadSVGProps }}
-                src={hoverToReadSVGProps.svgSrc}
+                src={hoverToReadSVGProps.svg}
                 alt="Hover to Read" 
                 width={hoverToReadSVGProps.width} height={hoverToReadSVGProps.height} 
             />
