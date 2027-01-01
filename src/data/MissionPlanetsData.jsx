@@ -47,9 +47,9 @@ export const MISSION_PLANETS_DATA = [
         },
         textProps: {
             text: "Learn from peers and leaders, by sharing ideas and growing",
-            width: 245,
-            top: 108.75,
-            left: 41.88
+            width: 262,
+            top: 116,
+            left: 33.32
         },
         hoverToReadSVGProps: {
             svg: "/images/about-us/mission/education-hover-to-read.svg",
@@ -58,5 +58,35 @@ export const MISSION_PLANETS_DATA = [
             top: 209.56,
             left: 224.11
         }
-    }
+    },
+    {
+        id: "Innovation",
+        titleSVGProps: {
+            svg: "/images/about-us/mission/innovation-title.svg",
+            width: 175.81,
+            height: 57.93,
+            top: -36.8,
+            left: 52.86
+        },
+        planetSVGProps: {
+            svg: "/images/about-us/mission/innovation-planet.svg",
+            svgHover: "/images/about-us/mission/innovation-planet-hover.svg",
+            doesHaveHalo: true,
+            width: 313.71,
+            height: 250
+        },
+        textProps: {
+            text: "Gain hands on experience working in a team environment, challenging one’s skills",
+            width: 218,
+            top: 70,
+            left: 45.86
+        },
+        hoverToReadSVGProps: {
+            svg: "/images/about-us/mission/innovation-hover-to-read.svg",
+            width: 114.65,
+            height: 31.04,
+            top: 244,
+            left: 77.03
+        }
+    },
 ]
