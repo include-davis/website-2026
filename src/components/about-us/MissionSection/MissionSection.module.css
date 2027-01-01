@@ -7,7 +7,7 @@
     align-items: center;
     
     margin-top: 378px;
-    gap: 119px;
+    gap: 135.69px;
 }
 
 .textSection {
@@ -33,7 +33,10 @@
 }
 
 .interactableSection {
+    display: flex;
+    flex-wrap: wrap;
 
+    width: 1040px;
 }
 
 .starIcon {

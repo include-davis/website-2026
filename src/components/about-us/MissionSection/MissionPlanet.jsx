@@ -2,20 +2,23 @@ import Image from "next/image";
 
 import styles from './MissionPlanet.module.css';
 
-export default function MissionPlanet({ id, titleSVGProps, planetSVGProps, textProps, hoverToReadSVGProps }) {
+export default function MissionPlanet({ id, style, titleSVGProps, planetSVGProps, textProps, hoverToReadSVGProps }) {
     return (
-        <div className={styles.missionPlanet}>
+        <div 
+            className={styles.missionPlanet}
+            style={{...style }}
+        >
             <Image 
                 className={styles.missionPlanetTitle} 
-                style={{ ...titleSVGProps }}
+                style={{ ...titleSVGProps.style }}
                 src={titleSVGProps.svg} 
                 alt={id} 
-                width={titleSVGProps.width} height={titleSVGProps.height} 
+                width={titleSVGProps.style.width} height={titleSVGProps.style.height}
             />
 
             <div 
                 className={styles.missionPlanetImgContainer}
-                style={{ ...planetSVGProps }}
+                style={{ ...planetSVGProps.style }}
             >
                 <Image 
                     className={`
@@ -25,21 +28,22 @@ export default function MissionPlanet({ id, titleSVGProps, planetSVGProps, textP
                     `} 
                     src={planetSVGProps.svg} 
                     alt={`${id} Planet`}
-                    width={planetSVGProps.width} height={planetSVGProps.height} 
+                    width={planetSVGProps.style.width} height={planetSVGProps.style.height}
                 />
 
                 {planetSVGProps.svgHover != null && 
+                    // Hover SVG should be the same width and height so it just uses the regular SVG style values
                     <Image 
                         className={styles.missionPlanetImgAlt} 
                         src={planetSVGProps.svgHover} 
                         alt={`${id} Planet Hover`}
-                        width={planetSVGProps.width} height={planetSVGProps.height} 
+                        width={planetSVGProps.style.width} height={planetSVGProps.style.height}
                     />
                 }
 
                 <p 
                     className={styles.missionPlanetText}
-                    style={{ ...textProps }}
+                    style={{ ...textProps.style }}
                 >
                     {textProps.text}
                 </p>
@@ -47,10 +51,10 @@ export default function MissionPlanet({ id, titleSVGProps, planetSVGProps, textP
 
             <Image 
                 className={styles.missionPlanetHoverToRead} 
-                style={{ ...hoverToReadSVGProps }}
+                style={{ ...hoverToReadSVGProps.style }}
                 src={hoverToReadSVGProps.svg}
                 alt="Hover to Read" 
-                width={hoverToReadSVGProps.width} height={hoverToReadSVGProps.height} 
+                width={hoverToReadSVGProps.style.width} height={hoverToReadSVGProps.style.height}
             />
         </div>
     )
