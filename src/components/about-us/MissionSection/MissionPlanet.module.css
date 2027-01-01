@@ -20,11 +20,6 @@
     opacity: 1;
 }
 
-/* Education and Innovation also have a white halo */
-.missionPlanetImgHalo {
-    filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.2)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.3));
-}
-
 /* This is done since the planet svgs usually have a border and this lets them go edge-to-edge */
 .missionPlanetImg {
     position: absolute;
@@ -34,6 +29,11 @@
 
     opacity: 1;
     transition: opacity 300ms ease-out;
+}
+
+/* Education and Innovation also have a white halo */
+.missionPlanetImgHalo {
+    filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.2)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.3));
 }
 
 .missionPlanetImgAlt {
