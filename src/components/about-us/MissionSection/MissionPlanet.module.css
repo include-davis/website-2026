@@ -4,15 +4,10 @@
 
 .missionPlanetTitle {
     position: absolute;
-    top: -41.57px;
-    left: 12.26px;
 }
 
 .missionPlanetImgContainer {
     position: relative;
-
-    width: 326.39px;
-    height: 311.19px;
 }
 
 /* Shows text when hovering */
@@ -63,6 +58,4 @@
 
 .missionPlanetHoverToRead {
     position: absolute;
-    top: calc(311.19px + 1.05px);
-    right: 101.72px;
 }

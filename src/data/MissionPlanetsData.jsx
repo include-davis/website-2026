@@ -2,13 +2,15 @@ export const MISSION_PLANETS_DATA = [
     {
         id: "Community",
         titleSVGProps: {
-            svg: "/images/about-us/mission/community-title.svg",
+            svgSrc: "/images/about-us/mission/community-title.svg",
             width: 172.65,
-            height: 103.54
+            height: 103.54,
+            top: -41.57,
+            left: 12.26
         },
         planetSVGProps: {
-            svg: "/images/about-us/mission/community-planet.svg",
-            svgHover: null,
+            svgSrc: "/images/about-us/mission/community-planet.svg",
+            svgSrcHover: null,
             width: 326.39,
             height: 311.19
         },
@@ -19,9 +21,11 @@ export const MISSION_PLANETS_DATA = [
             left: 41.88
         },
         hoverToReadSVGProps: {
-            svg: "/images/about-us/mission/community-hover-to-read.svg",
+            svgSrc: "/images/about-us/mission/community-hover-to-read.svg",
             width: 123.81,
-            height: 23.08
+            height: 23.08,
+            top: 311.19 + 1.05,
+            right: 101.72
         }
     }
 ]
