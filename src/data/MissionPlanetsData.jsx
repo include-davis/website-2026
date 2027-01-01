@@ -89,4 +89,34 @@ export const MISSION_PLANETS_DATA = [
             left: 77.03
         }
     },
+    {
+        id: "Mentorship",
+        titleSVGProps: {
+            svg: "/images/about-us/mission/mentorship-title.svg",
+            width: 183.05,
+            height: 49.83,
+            top: -43.25,
+            left: 62.56
+        },
+        planetSVGProps: {
+            svg: "/images/about-us/mission/mentorship-planet.svg",
+            svgHover: null,
+            doesHaveHalo: false,
+            width: 302.74,
+            height: 300.8
+        },
+        textProps: {
+            text: "Gather better ideas with the help of experienced members who will guide you in the process of self discovery",
+            width: 245,
+            top: 83.5,
+            left: 30.9
+        },
+        hoverToReadSVGProps: {
+            svg: "/images/about-us/mission/mentorship-hover-to-read.svg",
+            width: 111.7,
+            height: 61.6,
+            top: 258.55,
+            right: 14.61
+        }
+    },
 ]
