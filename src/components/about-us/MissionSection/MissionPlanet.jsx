@@ -2,39 +2,46 @@ import Image from "next/image";
 
 import styles from './MissionPlanet.module.css';
 
-export default function MissionPlanet() {
+export default function MissionPlanet({ id, titleSVGProps, planetSVGProps, textProps, hoverToReadSVGProps }) {
     return (
         <div className={styles.missionPlanet}>
             <Image 
                 className={styles.missionPlanetTitle} 
-                src={"/images/about-us/mission/community-title.svg"} 
-                alt="Community" 
-                width={172.65} height={103.54} 
+                src={titleSVGProps.svg} 
+                alt={id} 
+                width={titleSVGProps.width} height={titleSVGProps.height} 
             />
 
             <div className={styles.missionPlanetImgContainer}>
                 <Image 
-                    className={`${styles.missionPlanetImg} ${styles.a}`} 
-                    src={"/images/about-us/mission/community-planet.svg"} 
-                    alt="Community Planet" 
-                    width={326.39} height={311.19} 
+                    className={`${styles.missionPlanetImg} ${styles.animate ? planetSVGProps.svgHover != null : ''}`} 
+                    src={planetSVGProps.svg} 
+                    alt={`${id} Planet`}
+                    width={planetSVGProps.width} height={planetSVGProps.height} 
                 />
 
-                <Image 
-                    className={styles.missionPlanetImgAlt} 
-                    src={"/images/about-us/mission/community-planet-hover.svg"} 
-                    alt="Community Planet Hover" 
-                    width={326.39} height={311.19} 
-                />
+                {planetSVGProps.svgHover != null && 
+                    <Image 
+                        className={styles.missionPlanetImgAlt} 
+                        src={planetSVGProps.svgHover} 
+                        alt={`${id} Planet Hover`}
+                        width={planetSVGProps.width} height={planetSVGProps.height} 
+                    />
+                }
 
-                <p className={styles.missionPlanetText}>Become part of a community of people who share the same interests and goals </p>
+                <p 
+                    className={styles.missionPlanetText}
+                    style={{ ...textProps }}
+                >
+                    {textProps.text}
+                </p>
             </div>
 
             <Image 
                 className={styles.missionPlanetHoverToRead} 
-                src={"/images/about-us/mission/community-hover-to-read.svg"} 
+                src={hoverToReadSVGProps.svg}
                 alt="Hover to Read" 
-                width={123.81} height={23.08} 
+                width={hoverToReadSVGProps.width} height={hoverToReadSVGProps.height} 
             />
         </div>
     )
