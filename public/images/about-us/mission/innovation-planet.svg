@@ -1,6 +1,6 @@
-<svg width="349" height="330" viewBox="0 0 349 330" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g filter="url(#filter0_d_1196_8177)">
-<g filter="url(#filter1_d_1196_8177)">
+<svg width="333" height="250" viewBox="16.548 40 333 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g>
+<g>
 <circle cx="176.643" cy="165" r="125" fill="url(#paint0_linear_1196_8177)"/>
 </g>
 <g filter="url(#filter2_d_1196_8177)">
@@ -11,27 +11,6 @@
 </g>
 </g>
 <defs>
-<filter id="filter0_d_1196_8177" x="-10.3569" y="25" width="369.43" height="280" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feMorphology radius="5" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_1196_8177"/>
-<feOffset/>
-<feGaussianBlur stdDeviation="5"/>
-<feComposite in2="hardAlpha" operator="out"/>
-<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.2 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1196_8177"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1196_8177" result="shape"/>
-</filter>
-<filter id="filter1_d_1196_8177" x="11.6431" y="0" width="330" height="330" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset/>
-<feGaussianBlur stdDeviation="20"/>
-<feComposite in2="hardAlpha" operator="out"/>
-<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.3 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1196_8177"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1196_8177" result="shape"/>
-</filter>
 <filter id="filter2_d_1196_8177" x="16.5479" y="81.0945" width="332.168" height="178.019" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
